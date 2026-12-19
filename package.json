@@ -41,12 +41,12 @@
 		"@heroicons/vue": "2.2.0",
 		"@nuxt/eslint-config": "1.17.0",
 		"@nuxt/module-builder": "1.0.4",
-		"@nuxt/schema": "4.6.4",
+		"@nuxt/schema": "4.7.1",
 		"@nuxtjs/tailwindcss": "6.14.0",
-		"@types/node": "26.6.6",
-		"eslint": "10.15.0",
-		"nuxt": "4.6.4",
+		"@types/node": "26.6.12",
+		"eslint": "10.17.0",
+		"nuxt": "4.7.1",
 		"typescript": "5.9.3"
 	},
-	"packageManager": "pnpm@12.21.0+sha512.66fd8278ee28935ce951792d34367ff3af5c432a2756445823029533835b8da529bbe0be5130afd56ed0713fb8789e47bad82d93bd5ae2fe54b15562d6276ef0"
+	"packageManager": "pnpm@12.29.0+sha512.deae9ae2928a517c74b622f46829a861265c024d8a26f0900d551a894f026951b8c3a8bfa09cccda152d354adae29fdea33667f67ad6b19c079450a5239a2871"
 }
